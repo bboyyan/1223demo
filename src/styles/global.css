@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Custom Fonts */
+  --font-playfair: "Playfair Display", serif;
+  --font-cormorant: "Cormorant Garamond", serif;
+
+  /* Custom Colors */
+  --color-theme-bg: #F2F0EB;
+  --color-theme-card: #FAFAFA;
+
+  /* Custom Border Radius */
+  --radius-4xl: 40px;
+
+  /* Extend Animations */
+  --animate-fade-in: fadeIn 0.5s ease-out;
+  --animate-slide-up: slideUp 0.8s ease-out forwards;
+
+  /* Extend Pulse Slow */
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-theme-bg);
+    color: var(--color-neutral-800);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');

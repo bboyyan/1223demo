@@ -1,0 +1,37 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/layout/Navbar.jsx";
+import Hero from "../components/sections/Hero.jsx";
+import Philosophy from "../components/sections/Philosophy.jsx";
+import Treatment from "../components/sections/Treatment.jsx";
+import Stats from "../components/sections/Stats.jsx";
+import CTA from "../components/sections/CTA.jsx";
+import Footer from "../components/layout/Footer.jsx";
+import MobileStickyBooking from "../components/mobile/MobileStickyBooking.jsx";
+---
+
+<Layout title="LUMIÈRE SPA | 頂級美胸按摩">
+	<Navbar client:load />
+	<Hero client:load />
+
+	<div
+		class="bg-theme-card relative pt-20 md:pt-32 pb-20 px-6 md:px-16 overflow-hidden"
+	>
+		{/* Decorative Text */}
+		<div
+			class="absolute top-20 right-0 text-[100px] md:text-[200px] leading-none font-playfair text-neutral-100 opacity-60 pointer-events-none select-none z-0"
+		>
+			Luxe
+		</div>
+
+		<div class="container mx-auto relative z-10">
+			<Philosophy client:visible />
+			<Treatment client:visible />
+			<Stats client:visible />
+			<CTA client:visible />
+		</div>
+	</div>
+
+	<Footer client:visible />
+	<MobileStickyBooking client:load />
+</Layout>

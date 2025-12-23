@@ -1,0 +1,27 @@
+---
+import '../styles/global.css';
+
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-TW">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="LUMIÈRE SPA 頂級美胸按摩 - 專為亞洲女性量身打造的極致美胸工藝" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body class="min-h-screen flex items-center justify-center p-0 md:p-8 text-neutral-800 bg-theme-bg">
+        <!-- Main Card Container -->
+        <main class="w-full max-w-[1400px] bg-theme-card md:rounded-4xl shadow-none md:shadow-2xl overflow-hidden relative mx-auto transition-all duration-500 min-h-screen md:min-h-[calc(100vh-4rem)]">
+		    <slot />
+        </main>
+	</body>
+</html>
